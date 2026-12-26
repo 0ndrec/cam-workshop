@@ -1,0 +1,19 @@
+[package]
+name = "cam-mesh"
+description = "STL meshes and a CPU renderer for CAM-workshop previews"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+glam.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+cam-core.workspace = true
+cam-solidcam.workspace = true
+image = { workspace = true, features = ["png"] }
+
+[lints]
+workspace = true

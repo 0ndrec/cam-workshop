@@ -1,0 +1,2 @@
+# Names in documentation that are not code.
+doc-valid-idents = ["SolidCAM", "SolidWorks", "InventorCAM", "iMachining", "MTConnect", ".."]

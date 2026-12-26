@@ -1,0 +1,33 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Local application data
+/data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+
+# Sample SolidCAM projects (large, customer data)
+/test_data/
+
+# Fixtures derived from test_data (customer data) - see fixtures/README.md
+/fixtures/local/
+
+# Python leftovers (fixture capture runs against the python-v0.1.0 tag)
+__pycache__/
+.venv/
+
+# The demo shop, when it is made here (docs/development.md)
+/demo/
+
+# IDEs / OS
+/.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!--
+    CAM-workshop application icon, master drawing for 60 px and larger.
+    Metaphors (two at most): a machined block with a pocket and its toolpath
+    (CAM), and a magnifier (search). Light from the upper left; shadow per the
+    Windows icon guidelines (distance 3, size 7 at 256 px, about 30 % black).
+    Isometric block: top vertex (112, 24), half-width 96, height 64.
+  -->
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A6D4FF"/>
+      <stop offset="1" stop-color="#6FAEF7"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4189EC"/>
+      <stop offset="1" stop-color="#2E6CD2"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A5FC2"/>
+      <stop offset="1" stop-color="#1C469A"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5D9DF0"/>
+      <stop offset="1" stop-color="#7DB7FA"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBFDFF"/>
+      <stop offset="1" stop-color="#B4C2D2"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="0.38" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#D3E6FB" stop-opacity="0.9"/>
+    </radialGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F08A3C"/>
+      <stop offset="1" stop-color="#C95A1A"/>
+    </linearGradient>
+    <clipPath id="opening">
+      <path d="M112 48.4 L165.8 79.4 L112 110.5 L58.2 79.4 Z"/>
+    </clipPath>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="1.5" dy="2.6" stdDeviation="3.5" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <!-- Block -->
+    <path d="M16 79.4 L112 134.9 L112 198.9 L16 143.4 Z" fill="url(#left)"/>
+    <path d="M112 134.9 L208 79.4 L208 143.4 L112 198.9 Z" fill="url(#right)"/>
+    <path d="M112 24 L208 79.4 L112 134.9 L16 79.4 Z" fill="url(#top)"/>
+    <!-- Pocket: floor, then the two far walls -->
+    <g clip-path="url(#opening)">
+      <path d="M112 64.4 L165.8 95.4 L112 126.5 L58.2 95.4 Z" fill="url(#floor)"/>
+      <path d="M112 48.4 L58.2 79.4 L58.2 95.4 L112 64.4 Z" fill="#2559BA"/>
+      <path d="M112 48.4 L165.8 79.4 L165.8 95.4 L112 64.4 Z" fill="#3B7FE2"/>
+      <!-- Toolpath: two offset contours on the floor, linked -->
+      <path d="M112 71 L140.8 87.7 L112 104.3 L83.2 87.7 Z M112 71 L112 79.9 L125.4 87.7 L112 95.4 L98.6 87.7 Z"
+            fill="none" stroke="#FF8F3F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <!-- Lit top edges and the rounded silhouette -->
+    <path d="M16 79.4 L112 134.9 L208 79.4" fill="none" stroke="#D4EAFF" stroke-opacity="0.75"
+          stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M112 24 L208 79.4 L208 143.4 L112 198.9 L16 143.4 L16 79.4 Z" fill="none" stroke="#17408E"
+          stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Magnifier -->
+    <line x1="208" y1="208" x2="233" y2="233" stroke="url(#handle)" stroke-width="22" stroke-linecap="round"/>
+    <line x1="202" y1="202" x2="211" y2="211" stroke="#7A8A9C" stroke-width="24"/>
+    <circle cx="170" cy="170" r="44" fill="url(#glass)"/>
+    <path d="M140 160 A31 31 0 0 1 160 140" fill="none" stroke="#A9BDD3" stroke-opacity="0.9"
+          stroke-width="6" stroke-linecap="round"/>
+    <circle cx="170" cy="170" r="44" fill="none" stroke="url(#ring)" stroke-width="12"/>
+    <circle cx="170" cy="170" r="50.5" fill="none" stroke="#4A5A6D" stroke-width="2"/>
+    <circle cx="170" cy="170" r="37.5" fill="none" stroke="#6B7B8E" stroke-width="1.5"/>
+  </g>
+</svg>

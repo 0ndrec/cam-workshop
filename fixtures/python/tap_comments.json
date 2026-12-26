@@ -1,0 +1,197 @@
+[
+ {
+  "comment": "* TOOL 20 DIA1.5 END MILL *",
+  "expected": {
+   "tool_number": 20,
+   "diameter": "1.5",
+   "name": "END MILL",
+   "tool_type": "END MILL",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 20 DIA1.5 END MILL"
+ },
+ {
+  "comment": "*TOOL 20 - DIA 1.5 R 0.*",
+  "expected": {
+   "tool_number": 20,
+   "diameter": "1.5",
+   "name": "",
+   "tool_type": "",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 20 - DIA 1.5 R 0"
+ },
+ {
+  "comment": "---- Tool 17 -- FAST MILL 6 L 30 ER 16 L 100 D6. L30. ----",
+  "expected": {
+   "tool_number": 17,
+   "diameter": "6.0",
+   "name": "FAST MILL 6",
+   "tool_type": "MILL",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "Tool 17 -- FAST MILL 6 L 30 ER 16 L 100 D6. L30"
+ },
+ {
+  "comment": "TOOL20 BALL NOSE MILL D8 R4",
+  "expected": {
+   "tool_number": 20,
+   "diameter": "8.0",
+   "name": "BALL NOSE MILL",
+   "tool_type": "BALL NOSE MILL",
+   "corner_radius": "4.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL20 BALL NOSE MILL D8 R4"
+ },
+ {
+  "comment": "TOOL 3 SPOT DRILL DIA 10",
+  "expected": {
+   "tool_number": 3,
+   "diameter": "10.0",
+   "name": "SPOT DRILL",
+   "tool_type": "SPOT DRILL",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 3 SPOT DRILL DIA 10"
+ },
+ {
+  "comment": "TOOL 5 DRILL 6.8",
+  "expected": {
+   "tool_number": 5,
+   "diameter": "0.0",
+   "name": "DRILL 6.8",
+   "tool_type": "DRILL",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 5 DRILL 6.8"
+ },
+ {
+  "comment": "no tool here",
+  "expected": null,
+  "norm_ws": "no tool here"
+ },
+ {
+  "comment": "TOOL",
+  "expected": null,
+  "norm_ws": "TOOL"
+ },
+ {
+  "comment": "TOOL 7",
+  "expected": {
+   "tool_number": 7,
+   "diameter": "0.0",
+   "name": "",
+   "tool_type": "",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 7"
+ },
+ {
+  "comment": "T1 M6",
+  "expected": null,
+  "norm_ws": "T1 M6"
+ },
+ {
+  "comment": "TOOL 12 THREAD MILL D 5.5 R0.2",
+  "expected": {
+   "tool_number": 12,
+   "diameter": "5.5",
+   "name": "THREAD MILL",
+   "tool_type": "THREAD MILL",
+   "corner_radius": "0.2",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 12 THREAD MILL D 5.5 R0.2"
+ },
+ {
+  "comment": "TOOL 9 CHAMFER MILL D12 KEGEL 90",
+  "expected": {
+   "tool_number": 9,
+   "diameter": "12.0",
+   "name": "CHAMFER MILL",
+   "tool_type": "CHAMFER MILL",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 9 CHAMFER MILL D12 KEGEL 90"
+ },
+ {
+  "comment": "TOOL 4 BULLNOSE MILL D10 R1",
+  "expected": {
+   "tool_number": 4,
+   "diameter": "10.0",
+   "name": "BULLNOSE MILL",
+   "tool_type": "BULLNOSE MILL",
+   "corner_radius": "1.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 4 BULLNOSE MILL D10 R1"
+ },
+ {
+  "comment": "tool 30 face mill dia 50",
+  "expected": {
+   "tool_number": 30,
+   "diameter": "50.0",
+   "name": "face mill",
+   "tool_type": "FACE MILL",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "tool 30 face mill dia 50"
+ },
+ {
+  "comment": "TOOL 8 CENTER DRILL",
+  "expected": {
+   "tool_number": 8,
+   "diameter": "0.0",
+   "name": "CENTER DRILL",
+   "tool_type": "CENTER DRILL",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 8 CENTER DRILL"
+ },
+ {
+  "comment": "TOOL 15 TAP M8",
+  "expected": {
+   "tool_number": 15,
+   "diameter": "0.0",
+   "name": "TAP M8",
+   "tool_type": "TAP",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 15 TAP M8"
+ },
+ {
+  "comment": "TOOL 16 REAMER D6H7",
+  "expected": {
+   "tool_number": 16,
+   "diameter": "6.0",
+   "name": "REAMER H7",
+   "tool_type": "REAMER",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 16 REAMER D6H7"
+ },
+ {
+  "comment": "TOOL 2 FINISH 14 L 35 ER 32 L 100",
+  "expected": {
+   "tool_number": 2,
+   "diameter": "0.0",
+   "name": "FINISH 14",
+   "tool_type": "",
+   "corner_radius": "0.0",
+   "source": "tap"
+  },
+  "norm_ws": "TOOL 2 FINISH 14 L 35 ER 32 L 100"
+ }
+]

@@ -1,0 +1,18 @@
+[package]
+name = "cam-files"
+description = "Any files as CAM-workshop projects: NC programs, drawings, whatever a shop's jobs are"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+cam-core.workspace = true
+nclex.workspace = true
+
+[dev-dependencies]
+pretty_assertions.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true

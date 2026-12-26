@@ -1,0 +1,26 @@
+[package]
+name = "cam-sheet"
+description = "Tool sheets of CAM projects: an HTML template filled from the index, printed to an A4 PDF"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+base64.workspace = true
+cam-core.workspace = true
+cam-db.workspace = true
+cam-mesh.workspace = true
+dirs.workspace = true
+image = { workspace = true, features = ["png"] }
+minijinja.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

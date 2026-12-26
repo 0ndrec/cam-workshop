@@ -1,0 +1,29 @@
+[package]
+name = "cam-db"
+description = "CAM-workshop index database: SQLite + FTS5 schema, migrations, search, settings and the indexing pipeline"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+cam-core.workspace = true
+chrono.workspace = true
+dirs.workspace = true
+dunce.workspace = true
+rayon.workspace = true
+rusqlite.workspace = true
+rusqlite_migration.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+cam-files.workspace = true
+cam-solidcam.workspace = true
+pretty_assertions.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true

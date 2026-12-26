@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!--
+    CAM-workshop icon, hand-fitted drawing for 20–24 px (the taskbar at 100 %):
+    straight-on like icon-16.svg, with both toolpath contours; edges on whole
+    pixels, no shadow.
+  -->
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#62A3F4"/>
+      <stop offset="1" stop-color="#3D82E6"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F08A3C"/>
+      <stop offset="1" stop-color="#C95A1A"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="15" height="15" rx="2.5" fill="url(#plate)" stroke="#1E4CA2"/>
+  <rect x="4" y="4" width="10" height="10" rx="1.5" fill="#1E4CA2"/>
+  <path d="M5.5 5.5 H12.5 V12.5 H5.5 Z M5.5 7.5 H7.5 M7.5 7.5 H10.5 V10.5 H7.5 Z" fill="none"
+        stroke="#FF8F3F" stroke-linejoin="round"/>
+  <line x1="19.6" y1="19.6" x2="22" y2="22" stroke="url(#handle)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="16.5" cy="16.5" r="4.25" fill="#F4F9FF" stroke="#3E4E61" stroke-width="1.75"/>
+  <path d="M14.2 15.9 A2.5 2.5 0 0 1 15.9 14.2" fill="none" stroke="#9FB3C8" stroke-width="1"
+        stroke-linecap="round"/>
+</svg>

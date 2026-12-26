@@ -1,0 +1,2483 @@
+{
+ "human_size": [
+  {
+   "n": 0,
+   "expected": "0 B"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 532,
+   "expected": "532 B"
+  },
+  {
+   "n": 1023,
+   "expected": "1023 B"
+  },
+  {
+   "n": 1024,
+   "expected": "1.0 KB"
+  },
+  {
+   "n": 1025,
+   "expected": "1.0 KB"
+  },
+  {
+   "n": 1536,
+   "expected": "1.5 KB"
+  },
+  {
+   "n": 10239,
+   "expected": "10.0 KB"
+  },
+  {
+   "n": 10240,
+   "expected": "10.0 KB"
+  },
+  {
+   "n": 1048575,
+   "expected": "1024.0 KB"
+  },
+  {
+   "n": 1048576,
+   "expected": "1.0 MB"
+  },
+  {
+   "n": 1048577,
+   "expected": "1.0 MB"
+  },
+  {
+   "n": 5976883,
+   "expected": "5.7 MB"
+  },
+  {
+   "n": 6014942,
+   "expected": "5.7 MB"
+  },
+  {
+   "n": 673485,
+   "expected": "657.7 KB"
+  },
+  {
+   "n": 327680,
+   "expected": "320.0 KB"
+  },
+  {
+   "n": 32768,
+   "expected": "32.0 KB"
+  },
+  {
+   "n": 1073741823,
+   "expected": "1024.0 MB"
+  },
+  {
+   "n": 1073741824,
+   "expected": "1.0 GB"
+  },
+  {
+   "n": 1099511627776,
+   "expected": "1.0 TB"
+  },
+  {
+   "n": 1125899906842623,
+   "expected": "1024.0 TB"
+  },
+  {
+   "n": 1125899906842624,
+   "expected": "1.0 PB"
+  },
+  {
+   "n": 1152921504606846976,
+   "expected": "1024.0 PB"
+  },
+  {
+   "n": 9223372036854775807,
+   "expected": "8192.0 PB"
+  },
+  {
+   "n": -5,
+   "expected": "-5 B"
+  },
+  {
+   "n": -2048,
+   "expected": "-2048 B"
+  },
+  {
+   "n": 10349481,
+   "expected": "9.9 MB"
+  },
+  {
+   "n": 50371590076,
+   "expected": "46.9 GB"
+  },
+  {
+   "n": 490712,
+   "expected": "479.2 KB"
+  },
+  {
+   "n": 42928175650,
+   "expected": "40.0 GB"
+  },
+  {
+   "n": 127292,
+   "expected": "124.3 KB"
+  },
+  {
+   "n": 9353,
+   "expected": "9.1 KB"
+  },
+  {
+   "n": 47,
+   "expected": "47 B"
+  },
+  {
+   "n": 228,
+   "expected": "228 B"
+  },
+  {
+   "n": 2591779256838933,
+   "expected": "2.3 PB"
+  },
+  {
+   "n": 288040103571,
+   "expected": "268.3 GB"
+  },
+  {
+   "n": 149815897881,
+   "expected": "139.5 GB"
+  },
+  {
+   "n": 25377448772207,
+   "expected": "23.1 TB"
+  },
+  {
+   "n": 901980104776,
+   "expected": "840.0 GB"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 685954,
+   "expected": "669.9 KB"
+  },
+  {
+   "n": 1486504644440,
+   "expected": "1.4 TB"
+  },
+  {
+   "n": 7633582,
+   "expected": "7.3 MB"
+  },
+  {
+   "n": 158816040356249,
+   "expected": "144.4 TB"
+  },
+  {
+   "n": 1348528,
+   "expected": "1.3 MB"
+  },
+  {
+   "n": 792702842,
+   "expected": "756.0 MB"
+  },
+  {
+   "n": 194423396583778,
+   "expected": "176.8 TB"
+  },
+  {
+   "n": 157152,
+   "expected": "153.5 KB"
+  },
+  {
+   "n": 234184241738,
+   "expected": "218.1 GB"
+  },
+  {
+   "n": 1096433348933815,
+   "expected": "997.2 TB"
+  },
+  {
+   "n": 38712,
+   "expected": "37.8 KB"
+  },
+  {
+   "n": 88733,
+   "expected": "86.7 KB"
+  },
+  {
+   "n": 55021894160067,
+   "expected": "50.0 TB"
+  },
+  {
+   "n": 2782969164506,
+   "expected": "2.5 TB"
+  },
+  {
+   "n": 72,
+   "expected": "72 B"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 5,
+   "expected": "5 B"
+  },
+  {
+   "n": 11564702250136,
+   "expected": "10.5 TB"
+  },
+  {
+   "n": 2173001741924,
+   "expected": "2.0 TB"
+  },
+  {
+   "n": 42292455843,
+   "expected": "39.4 GB"
+  },
+  {
+   "n": 185109833,
+   "expected": "176.5 MB"
+  },
+  {
+   "n": 9,
+   "expected": "9 B"
+  },
+  {
+   "n": 355758706008223,
+   "expected": "323.6 TB"
+  },
+  {
+   "n": 6239940906142,
+   "expected": "5.7 TB"
+  },
+  {
+   "n": 1026,
+   "expected": "1.0 KB"
+  },
+  {
+   "n": 1310684762127,
+   "expected": "1.2 TB"
+  },
+  {
+   "n": 10,
+   "expected": "10 B"
+  },
+  {
+   "n": 287706570453,
+   "expected": "267.9 GB"
+  },
+  {
+   "n": 3432861713,
+   "expected": "3.2 GB"
+  },
+  {
+   "n": 2441749945470290,
+   "expected": "2.2 PB"
+  },
+  {
+   "n": 22075685590148,
+   "expected": "20.1 TB"
+  },
+  {
+   "n": 178375702085356,
+   "expected": "162.2 TB"
+  },
+  {
+   "n": 221246027393689,
+   "expected": "201.2 TB"
+  },
+  {
+   "n": 2297,
+   "expected": "2.2 KB"
+  },
+  {
+   "n": 9808,
+   "expected": "9.6 KB"
+  },
+  {
+   "n": 280766823768386,
+   "expected": "255.4 TB"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 15146,
+   "expected": "14.8 KB"
+  },
+  {
+   "n": 77034,
+   "expected": "75.2 KB"
+  },
+  {
+   "n": 2282662390504,
+   "expected": "2.1 TB"
+  },
+  {
+   "n": 240787775164938,
+   "expected": "219.0 TB"
+  },
+  {
+   "n": 116,
+   "expected": "116 B"
+  },
+  {
+   "n": 165753,
+   "expected": "161.9 KB"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 4,
+   "expected": "4 B"
+  },
+  {
+   "n": 231329590521576,
+   "expected": "210.4 TB"
+  },
+  {
+   "n": 3321554,
+   "expected": "3.2 MB"
+  },
+  {
+   "n": 206855391014253,
+   "expected": "188.1 TB"
+  },
+  {
+   "n": 17,
+   "expected": "17 B"
+  },
+  {
+   "n": 604711545805,
+   "expected": "563.2 GB"
+  },
+  {
+   "n": 20201333,
+   "expected": "19.3 MB"
+  },
+  {
+   "n": 72440455092162,
+   "expected": "65.9 TB"
+  },
+  {
+   "n": 2500432997879282,
+   "expected": "2.2 PB"
+  },
+  {
+   "n": 161907757,
+   "expected": "154.4 MB"
+  },
+  {
+   "n": 781747,
+   "expected": "763.4 KB"
+  },
+  {
+   "n": 974642124653819,
+   "expected": "886.4 TB"
+  },
+  {
+   "n": 561324563334116,
+   "expected": "510.5 TB"
+  },
+  {
+   "n": 4279235438403730,
+   "expected": "3.8 PB"
+  },
+  {
+   "n": 1563764642990,
+   "expected": "1.4 TB"
+  },
+  {
+   "n": 56,
+   "expected": "56 B"
+  },
+  {
+   "n": 7629534,
+   "expected": "7.3 MB"
+  },
+  {
+   "n": 47,
+   "expected": "47 B"
+  },
+  {
+   "n": 196863132576,
+   "expected": "183.3 GB"
+  },
+  {
+   "n": 9268,
+   "expected": "9.1 KB"
+  },
+  {
+   "n": 4293408,
+   "expected": "4.1 MB"
+  },
+  {
+   "n": 83,
+   "expected": "83 B"
+  },
+  {
+   "n": 42490312443,
+   "expected": "39.6 GB"
+  },
+  {
+   "n": 48918,
+   "expected": "47.8 KB"
+  },
+  {
+   "n": 1696377,
+   "expected": "1.6 MB"
+  },
+  {
+   "n": 72275516701,
+   "expected": "67.3 GB"
+  },
+  {
+   "n": 307720882,
+   "expected": "293.5 MB"
+  },
+  {
+   "n": 37885,
+   "expected": "37.0 KB"
+  },
+  {
+   "n": 11203567421191,
+   "expected": "10.2 TB"
+  },
+  {
+   "n": 82744813656568,
+   "expected": "75.3 TB"
+  },
+  {
+   "n": 14,
+   "expected": "14 B"
+  },
+  {
+   "n": 140,
+   "expected": "140 B"
+  },
+  {
+   "n": 109346840411,
+   "expected": "101.8 GB"
+  },
+  {
+   "n": 736627362568916,
+   "expected": "670.0 TB"
+  },
+  {
+   "n": 121554950506,
+   "expected": "113.2 GB"
+  },
+  {
+   "n": 33409127042969,
+   "expected": "30.4 TB"
+  },
+  {
+   "n": 361095443882915,
+   "expected": "328.4 TB"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 410665699,
+   "expected": "391.6 MB"
+  },
+  {
+   "n": 305937849107863,
+   "expected": "278.2 TB"
+  },
+  {
+   "n": 9439579059938,
+   "expected": "8.6 TB"
+  },
+  {
+   "n": 5088655468,
+   "expected": "4.7 GB"
+  },
+  {
+   "n": 582304904462361,
+   "expected": "529.6 TB"
+  },
+  {
+   "n": 3547,
+   "expected": "3.5 KB"
+  },
+  {
+   "n": 52023950630,
+   "expected": "48.5 GB"
+  },
+  {
+   "n": 154043700416057,
+   "expected": "140.1 TB"
+  },
+  {
+   "n": 14430009,
+   "expected": "13.8 MB"
+  },
+  {
+   "n": 36829449,
+   "expected": "35.1 MB"
+  },
+  {
+   "n": 1049486,
+   "expected": "1.0 MB"
+  },
+  {
+   "n": 119867587097902,
+   "expected": "109.0 TB"
+  },
+  {
+   "n": 66,
+   "expected": "66 B"
+  },
+  {
+   "n": 2155310622809,
+   "expected": "2.0 TB"
+  },
+  {
+   "n": 399985236,
+   "expected": "381.5 MB"
+  },
+  {
+   "n": 24875,
+   "expected": "24.3 KB"
+  },
+  {
+   "n": 72065419227,
+   "expected": "67.1 GB"
+  },
+  {
+   "n": 5466633299,
+   "expected": "5.1 GB"
+  },
+  {
+   "n": 1827322456614753,
+   "expected": "1.6 PB"
+  },
+  {
+   "n": 289977025,
+   "expected": "276.5 MB"
+  },
+  {
+   "n": 46361567,
+   "expected": "44.2 MB"
+  },
+  {
+   "n": 14,
+   "expected": "14 B"
+  },
+  {
+   "n": 673,
+   "expected": "673 B"
+  },
+  {
+   "n": 329322899,
+   "expected": "314.1 MB"
+  },
+  {
+   "n": 1489524081798634,
+   "expected": "1.3 PB"
+  },
+  {
+   "n": 15,
+   "expected": "15 B"
+  },
+  {
+   "n": 20878344,
+   "expected": "19.9 MB"
+  },
+  {
+   "n": 180854553213732,
+   "expected": "164.5 TB"
+  },
+  {
+   "n": 43,
+   "expected": "43 B"
+  },
+  {
+   "n": 32131169665,
+   "expected": "29.9 GB"
+  },
+  {
+   "n": 144853986789,
+   "expected": "134.9 GB"
+  },
+  {
+   "n": 32,
+   "expected": "32 B"
+  },
+  {
+   "n": 7931719329484123,
+   "expected": "7.0 PB"
+  },
+  {
+   "n": 472668876,
+   "expected": "450.8 MB"
+  },
+  {
+   "n": 1341739062918503,
+   "expected": "1.2 PB"
+  },
+  {
+   "n": 206036353820,
+   "expected": "191.9 GB"
+  },
+  {
+   "n": 557661645270203,
+   "expected": "507.2 TB"
+  },
+  {
+   "n": 164805,
+   "expected": "160.9 KB"
+  },
+  {
+   "n": 699214,
+   "expected": "682.8 KB"
+  },
+  {
+   "n": 731076299,
+   "expected": "697.2 MB"
+  },
+  {
+   "n": 10336461927778,
+   "expected": "9.4 TB"
+  },
+  {
+   "n": 144907360918,
+   "expected": "135.0 GB"
+  },
+  {
+   "n": 753,
+   "expected": "753 B"
+  },
+  {
+   "n": 41947883622719,
+   "expected": "38.2 TB"
+  },
+  {
+   "n": 400841267,
+   "expected": "382.3 MB"
+  },
+  {
+   "n": 4435306174624,
+   "expected": "4.0 TB"
+  },
+  {
+   "n": 40939500,
+   "expected": "39.0 MB"
+  },
+  {
+   "n": 208439183762,
+   "expected": "194.1 GB"
+  },
+  {
+   "n": 10977235677319,
+   "expected": "10.0 TB"
+  },
+  {
+   "n": 216266437276188,
+   "expected": "196.7 TB"
+  },
+  {
+   "n": 2769352423357453,
+   "expected": "2.5 PB"
+  },
+  {
+   "n": 254430,
+   "expected": "248.5 KB"
+  },
+  {
+   "n": 11388563,
+   "expected": "10.9 MB"
+  },
+  {
+   "n": 46685,
+   "expected": "45.6 KB"
+  },
+  {
+   "n": 24868181110518,
+   "expected": "22.6 TB"
+  },
+  {
+   "n": 2386632126,
+   "expected": "2.2 GB"
+  },
+  {
+   "n": 15774,
+   "expected": "15.4 KB"
+  },
+  {
+   "n": 11656195678,
+   "expected": "10.9 GB"
+  },
+  {
+   "n": 2027951,
+   "expected": "1.9 MB"
+  },
+  {
+   "n": 4813,
+   "expected": "4.7 KB"
+  },
+  {
+   "n": 451258070,
+   "expected": "430.4 MB"
+  },
+  {
+   "n": 3924,
+   "expected": "3.8 KB"
+  },
+  {
+   "n": 198781880,
+   "expected": "189.6 MB"
+  },
+  {
+   "n": 41297,
+   "expected": "40.3 KB"
+  },
+  {
+   "n": 137263522268,
+   "expected": "127.8 GB"
+  },
+  {
+   "n": 1686,
+   "expected": "1.6 KB"
+  },
+  {
+   "n": 437,
+   "expected": "437 B"
+  },
+  {
+   "n": 25125619,
+   "expected": "24.0 MB"
+  },
+  {
+   "n": 5396,
+   "expected": "5.3 KB"
+  },
+  {
+   "n": 164155237675820,
+   "expected": "149.3 TB"
+  },
+  {
+   "n": 2160326973,
+   "expected": "2.0 GB"
+  },
+  {
+   "n": 44565985,
+   "expected": "42.5 MB"
+  },
+  {
+   "n": 10214079130361,
+   "expected": "9.3 TB"
+  },
+  {
+   "n": 953318185851433,
+   "expected": "867.0 TB"
+  },
+  {
+   "n": 1413184975119,
+   "expected": "1.3 TB"
+  },
+  {
+   "n": 67122886416235,
+   "expected": "61.0 TB"
+  },
+  {
+   "n": 3109516600220364,
+   "expected": "2.8 PB"
+  },
+  {
+   "n": 3424880517096,
+   "expected": "3.1 TB"
+  },
+  {
+   "n": 297840964,
+   "expected": "284.0 MB"
+  },
+  {
+   "n": 103852,
+   "expected": "101.4 KB"
+  },
+  {
+   "n": 1170,
+   "expected": "1.1 KB"
+  },
+  {
+   "n": 157811,
+   "expected": "154.1 KB"
+  },
+  {
+   "n": 7,
+   "expected": "7 B"
+  },
+  {
+   "n": 34123,
+   "expected": "33.3 KB"
+  },
+  {
+   "n": 521939718421810,
+   "expected": "474.7 TB"
+  },
+  {
+   "n": 515385176079953,
+   "expected": "468.7 TB"
+  },
+  {
+   "n": 19,
+   "expected": "19 B"
+  },
+  {
+   "n": 5559651386541605,
+   "expected": "4.9 PB"
+  },
+  {
+   "n": 28844408279,
+   "expected": "26.9 GB"
+  },
+  {
+   "n": 48,
+   "expected": "48 B"
+  },
+  {
+   "n": 892370111689,
+   "expected": "831.1 GB"
+  },
+  {
+   "n": 2174814688597848,
+   "expected": "1.9 PB"
+  },
+  {
+   "n": 1196283011106556,
+   "expected": "1.1 PB"
+  },
+  {
+   "n": 10733983,
+   "expected": "10.2 MB"
+  },
+  {
+   "n": 596788,
+   "expected": "582.8 KB"
+  },
+  {
+   "n": 10174,
+   "expected": "9.9 KB"
+  },
+  {
+   "n": 16,
+   "expected": "16 B"
+  },
+  {
+   "n": 403,
+   "expected": "403 B"
+  },
+  {
+   "n": 90324284601,
+   "expected": "84.1 GB"
+  },
+  {
+   "n": 2406200529899295,
+   "expected": "2.1 PB"
+  },
+  {
+   "n": 1182576186747,
+   "expected": "1.1 TB"
+  },
+  {
+   "n": 19,
+   "expected": "19 B"
+  },
+  {
+   "n": 135423998004446,
+   "expected": "123.2 TB"
+  },
+  {
+   "n": 15568155301,
+   "expected": "14.5 GB"
+  },
+  {
+   "n": 524389,
+   "expected": "512.1 KB"
+  },
+  {
+   "n": 5499,
+   "expected": "5.4 KB"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 43703086,
+   "expected": "41.7 MB"
+  },
+  {
+   "n": 265506,
+   "expected": "259.3 KB"
+  },
+  {
+   "n": 15311389443480,
+   "expected": "13.9 TB"
+  },
+  {
+   "n": 3678825569357,
+   "expected": "3.3 TB"
+  },
+  {
+   "n": 8,
+   "expected": "8 B"
+  },
+  {
+   "n": 359838,
+   "expected": "351.4 KB"
+  },
+  {
+   "n": 4117,
+   "expected": "4.0 KB"
+  },
+  {
+   "n": 364375575781289,
+   "expected": "331.4 TB"
+  },
+  {
+   "n": 41,
+   "expected": "41 B"
+  },
+  {
+   "n": 5,
+   "expected": "5 B"
+  },
+  {
+   "n": 3998482888719911,
+   "expected": "3.6 PB"
+  },
+  {
+   "n": 11998,
+   "expected": "11.7 KB"
+  },
+  {
+   "n": 12,
+   "expected": "12 B"
+  },
+  {
+   "n": 94,
+   "expected": "94 B"
+  },
+  {
+   "n": 2021981819,
+   "expected": "1.9 GB"
+  },
+  {
+   "n": 1286863200333,
+   "expected": "1.2 TB"
+  },
+  {
+   "n": 4254247247335,
+   "expected": "3.9 TB"
+  },
+  {
+   "n": 51505103409,
+   "expected": "48.0 GB"
+  },
+  {
+   "n": 5000270769564,
+   "expected": "4.5 TB"
+  },
+  {
+   "n": 227809592,
+   "expected": "217.3 MB"
+  },
+  {
+   "n": 94343085418236,
+   "expected": "85.8 TB"
+  },
+  {
+   "n": 390953792714652,
+   "expected": "355.6 TB"
+  },
+  {
+   "n": 106804,
+   "expected": "104.3 KB"
+  },
+  {
+   "n": 12203514216,
+   "expected": "11.4 GB"
+  },
+  {
+   "n": 46223593,
+   "expected": "44.1 MB"
+  },
+  {
+   "n": 35552606584397,
+   "expected": "32.3 TB"
+  },
+  {
+   "n": 536,
+   "expected": "536 B"
+  },
+  {
+   "n": 5669935209,
+   "expected": "5.3 GB"
+  },
+  {
+   "n": 2241649513530,
+   "expected": "2.0 TB"
+  },
+  {
+   "n": 952243,
+   "expected": "929.9 KB"
+  },
+  {
+   "n": 5799716770205,
+   "expected": "5.3 TB"
+  },
+  {
+   "n": 13453540677040,
+   "expected": "12.2 TB"
+  },
+  {
+   "n": 63115,
+   "expected": "61.6 KB"
+  },
+  {
+   "n": 19162843410,
+   "expected": "17.8 GB"
+  },
+  {
+   "n": 1896,
+   "expected": "1.9 KB"
+  },
+  {
+   "n": 8853,
+   "expected": "8.6 KB"
+  },
+  {
+   "n": 5284769315,
+   "expected": "4.9 GB"
+  },
+  {
+   "n": 53965329885224,
+   "expected": "49.1 TB"
+  },
+  {
+   "n": 30683,
+   "expected": "30.0 KB"
+  },
+  {
+   "n": 30995666464329,
+   "expected": "28.2 TB"
+  },
+  {
+   "n": 4949388399532306,
+   "expected": "4.4 PB"
+  },
+  {
+   "n": 12,
+   "expected": "12 B"
+  },
+  {
+   "n": 28467,
+   "expected": "27.8 KB"
+  },
+  {
+   "n": 6826713,
+   "expected": "6.5 MB"
+  },
+  {
+   "n": 1470466,
+   "expected": "1.4 MB"
+  },
+  {
+   "n": 5622173198062049,
+   "expected": "5.0 PB"
+  },
+  {
+   "n": 1398165052022419,
+   "expected": "1.2 PB"
+  },
+  {
+   "n": 364,
+   "expected": "364 B"
+  },
+  {
+   "n": 404196506371595,
+   "expected": "367.6 TB"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 36598,
+   "expected": "35.7 KB"
+  },
+  {
+   "n": 9129,
+   "expected": "8.9 KB"
+  },
+  {
+   "n": 3460,
+   "expected": "3.4 KB"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 175291624881,
+   "expected": "163.3 GB"
+  },
+  {
+   "n": 401667770480,
+   "expected": "374.1 GB"
+  },
+  {
+   "n": 2,
+   "expected": "2 B"
+  },
+  {
+   "n": 2390,
+   "expected": "2.3 KB"
+  },
+  {
+   "n": 653701284447657,
+   "expected": "594.5 TB"
+  },
+  {
+   "n": 740557,
+   "expected": "723.2 KB"
+  },
+  {
+   "n": 1644531,
+   "expected": "1.6 MB"
+  },
+  {
+   "n": 1484817436131433,
+   "expected": "1.3 PB"
+  },
+  {
+   "n": 9,
+   "expected": "9 B"
+  },
+  {
+   "n": 9,
+   "expected": "9 B"
+  },
+  {
+   "n": 3273910945395986,
+   "expected": "2.9 PB"
+  },
+  {
+   "n": 36576926055676,
+   "expected": "33.3 TB"
+  },
+  {
+   "n": 855,
+   "expected": "855 B"
+  },
+  {
+   "n": 531658021,
+   "expected": "507.0 MB"
+  },
+  {
+   "n": 671737796,
+   "expected": "640.6 MB"
+  },
+  {
+   "n": 15346214,
+   "expected": "14.6 MB"
+  },
+  {
+   "n": 1,
+   "expected": "1 B"
+  },
+  {
+   "n": 5181046033,
+   "expected": "4.8 GB"
+  },
+  {
+   "n": 2553562687426406,
+   "expected": "2.3 PB"
+  },
+  {
+   "n": 340765677543952,
+   "expected": "309.9 TB"
+  },
+  {
+   "n": 18651287007,
+   "expected": "17.4 GB"
+  },
+  {
+   "n": 243052,
+   "expected": "237.4 KB"
+  },
+  {
+   "n": 5095213,
+   "expected": "4.9 MB"
+  },
+  {
+   "n": 112203,
+   "expected": "109.6 KB"
+  },
+  {
+   "n": 388873,
+   "expected": "379.8 KB"
+  },
+  {
+   "n": 310,
+   "expected": "310 B"
+  },
+  {
+   "n": 8067,
+   "expected": "7.9 KB"
+  },
+  {
+   "n": 6880951243403,
+   "expected": "6.3 TB"
+  },
+  {
+   "n": 1597397,
+   "expected": "1.5 MB"
+  },
+  {
+   "n": 111374288482,
+   "expected": "103.7 GB"
+  },
+  {
+   "n": 206722840,
+   "expected": "197.1 MB"
+  },
+  {
+   "n": 2,
+   "expected": "2 B"
+  },
+  {
+   "n": 1167,
+   "expected": "1.1 KB"
+  },
+  {
+   "n": 484653,
+   "expected": "473.3 KB"
+  },
+  {
+   "n": 1431007554,
+   "expected": "1.3 GB"
+  },
+  {
+   "n": 97,
+   "expected": "97 B"
+  },
+  {
+   "n": 97,
+   "expected": "97 B"
+  },
+  {
+   "n": 9,
+   "expected": "9 B"
+  },
+  {
+   "n": 2284897523734034,
+   "expected": "2.0 PB"
+  },
+  {
+   "n": 86,
+   "expected": "86 B"
+  },
+  {
+   "n": 821903181342,
+   "expected": "765.5 GB"
+  },
+  {
+   "n": 15242,
+   "expected": "14.9 KB"
+  },
+  {
+   "n": 1085,
+   "expected": "1.1 KB"
+  }
+ ],
+ "fmt_diameter": [
+  {
+   "x": null,
+   "is_int": false,
+   "expected": "-"
+  },
+  {
+   "x": 0,
+   "is_int": true,
+   "expected": "-"
+  },
+  {
+   "x": "0.0",
+   "is_int": false,
+   "expected": "-"
+  },
+  {
+   "x": "-0.0",
+   "is_int": false,
+   "expected": "-"
+  },
+  {
+   "x": 12,
+   "is_int": true,
+   "expected": "Ø12"
+  },
+  {
+   "x": "12.0",
+   "is_int": false,
+   "expected": "Ø12"
+  },
+  {
+   "x": "5.98",
+   "is_int": false,
+   "expected": "Ø5.98"
+  },
+  {
+   "x": "1.5",
+   "is_int": false,
+   "expected": "Ø1.5"
+  },
+  {
+   "x": "0.0005",
+   "is_int": false,
+   "expected": "Ø0.001"
+  },
+  {
+   "x": "0.0004999",
+   "is_int": false,
+   "expected": "Ø0"
+  },
+  {
+   "x": "3.0005",
+   "is_int": false,
+   "expected": "Ø3.001"
+  },
+  {
+   "x": "2.675",
+   "is_int": false,
+   "expected": "Ø2.675"
+  },
+  {
+   "x": "1e-07",
+   "is_int": false,
+   "expected": "Ø0"
+  },
+  {
+   "x": "123456.789",
+   "is_int": false,
+   "expected": "Ø123456.789"
+  },
+  {
+   "x": "nan",
+   "is_int": false,
+   "expected": "Ønan"
+  },
+  {
+   "x": "inf",
+   "is_int": false,
+   "expected": "Øinf"
+  },
+  {
+   "x": "-inf",
+   "is_int": false,
+   "expected": "Ø-inf"
+  },
+  {
+   "x": "0.0015",
+   "is_int": false,
+   "expected": "Ø0.002"
+  },
+  {
+   "x": "0.0025",
+   "is_int": false,
+   "expected": "Ø0.003"
+  },
+  {
+   "x": "9.9995",
+   "is_int": false,
+   "expected": "Ø9.999"
+  },
+  {
+   "x": "-4.0",
+   "is_int": false,
+   "expected": "Ø-4"
+  },
+  {
+   "x": "11.98",
+   "is_int": false,
+   "expected": "Ø11.98"
+  },
+  {
+   "x": "0.30000000000000004",
+   "is_int": false,
+   "expected": "Ø0.3"
+  },
+  {
+   "x": "29.2",
+   "is_int": false,
+   "expected": "Ø29.2"
+  },
+  {
+   "x": "3.3095",
+   "is_int": false,
+   "expected": "Ø3.309"
+  },
+  {
+   "x": "11.01",
+   "is_int": false,
+   "expected": "Ø11.01"
+  },
+  {
+   "x": "31.33299",
+   "is_int": false,
+   "expected": "Ø31.333"
+  },
+  {
+   "x": "38.0",
+   "is_int": false,
+   "expected": "Ø38"
+  },
+  {
+   "x": "37.17",
+   "is_int": false,
+   "expected": "Ø37.17"
+  },
+  {
+   "x": "32.26642",
+   "is_int": false,
+   "expected": "Ø32.266"
+  },
+  {
+   "x": "8.23983",
+   "is_int": false,
+   "expected": "Ø8.24"
+  },
+  {
+   "x": "13.15692",
+   "is_int": false,
+   "expected": "Ø13.157"
+  },
+  {
+   "x": "7.31391",
+   "is_int": false,
+   "expected": "Ø7.314"
+  },
+  {
+   "x": "26.004",
+   "is_int": false,
+   "expected": "Ø26.004"
+  },
+  {
+   "x": "34.0",
+   "is_int": false,
+   "expected": "Ø34"
+  },
+  {
+   "x": "1.96",
+   "is_int": false,
+   "expected": "Ø1.96"
+  },
+  {
+   "x": "8.1118",
+   "is_int": false,
+   "expected": "Ø8.112"
+  },
+  {
+   "x": "18.6065",
+   "is_int": false,
+   "expected": "Ø18.607"
+  },
+  {
+   "x": "28.2",
+   "is_int": false,
+   "expected": "Ø28.2"
+  },
+  {
+   "x": "24.351",
+   "is_int": false,
+   "expected": "Ø24.351"
+  },
+  {
+   "x": "5.35",
+   "is_int": false,
+   "expected": "Ø5.35"
+  },
+  {
+   "x": "8.59",
+   "is_int": false,
+   "expected": "Ø8.59"
+  },
+  {
+   "x": "15.8",
+   "is_int": false,
+   "expected": "Ø15.8"
+  },
+  {
+   "x": "22.39",
+   "is_int": false,
+   "expected": "Ø22.39"
+  },
+  {
+   "x": "9.325",
+   "is_int": false,
+   "expected": "Ø9.325"
+  },
+  {
+   "x": "20.0",
+   "is_int": false,
+   "expected": "Ø20"
+  },
+  {
+   "x": "40.0",
+   "is_int": false,
+   "expected": "Ø40"
+  },
+  {
+   "x": "23.0",
+   "is_int": false,
+   "expected": "Ø23"
+  },
+  {
+   "x": "6.8",
+   "is_int": false,
+   "expected": "Ø6.8"
+  },
+  {
+   "x": "16.0",
+   "is_int": false,
+   "expected": "Ø16"
+  },
+  {
+   "x": "31.81",
+   "is_int": false,
+   "expected": "Ø31.81"
+  },
+  {
+   "x": "30.64",
+   "is_int": false,
+   "expected": "Ø30.64"
+  },
+  {
+   "x": "2.9",
+   "is_int": false,
+   "expected": "Ø2.9"
+  },
+  {
+   "x": "0.85",
+   "is_int": false,
+   "expected": "Ø0.85"
+  },
+  {
+   "x": "33.0",
+   "is_int": false,
+   "expected": "Ø33"
+  },
+  {
+   "x": "19.05",
+   "is_int": false,
+   "expected": "Ø19.05"
+  },
+  {
+   "x": "16.93",
+   "is_int": false,
+   "expected": "Ø16.93"
+  },
+  {
+   "x": "3.5392",
+   "is_int": false,
+   "expected": "Ø3.539"
+  },
+  {
+   "x": "33.69",
+   "is_int": false,
+   "expected": "Ø33.69"
+  },
+  {
+   "x": "30.704",
+   "is_int": false,
+   "expected": "Ø30.704"
+  },
+  {
+   "x": "30.3804",
+   "is_int": false,
+   "expected": "Ø30.38"
+  },
+  {
+   "x": "26.24",
+   "is_int": false,
+   "expected": "Ø26.24"
+  },
+  {
+   "x": "32.243",
+   "is_int": false,
+   "expected": "Ø32.243"
+  },
+  {
+   "x": "15.7",
+   "is_int": false,
+   "expected": "Ø15.7"
+  },
+  {
+   "x": "30.04392",
+   "is_int": false,
+   "expected": "Ø30.044"
+  },
+  {
+   "x": "10.2016",
+   "is_int": false,
+   "expected": "Ø10.202"
+  },
+  {
+   "x": "17.4996",
+   "is_int": false,
+   "expected": "Ø17.5"
+  },
+  {
+   "x": "3.03",
+   "is_int": false,
+   "expected": "Ø3.03"
+  },
+  {
+   "x": "4.8",
+   "is_int": false,
+   "expected": "Ø4.8"
+  },
+  {
+   "x": "28.39",
+   "is_int": false,
+   "expected": "Ø28.39"
+  },
+  {
+   "x": "30.0",
+   "is_int": false,
+   "expected": "Ø30"
+  },
+  {
+   "x": "24.486",
+   "is_int": false,
+   "expected": "Ø24.486"
+  },
+  {
+   "x": "35.685",
+   "is_int": false,
+   "expected": "Ø35.685"
+  },
+  {
+   "x": "10.051",
+   "is_int": false,
+   "expected": "Ø10.051"
+  },
+  {
+   "x": "33.633",
+   "is_int": false,
+   "expected": "Ø33.633"
+  },
+  {
+   "x": "38.93",
+   "is_int": false,
+   "expected": "Ø38.93"
+  },
+  {
+   "x": "28.0",
+   "is_int": false,
+   "expected": "Ø28"
+  },
+  {
+   "x": "12.97",
+   "is_int": false,
+   "expected": "Ø12.97"
+  },
+  {
+   "x": "1.09922",
+   "is_int": false,
+   "expected": "Ø1.099"
+  },
+  {
+   "x": "2.26797",
+   "is_int": false,
+   "expected": "Ø2.268"
+  },
+  {
+   "x": "31.66",
+   "is_int": false,
+   "expected": "Ø31.66"
+  },
+  {
+   "x": "1.0",
+   "is_int": false,
+   "expected": "Ø1"
+  },
+  {
+   "x": "14.0",
+   "is_int": false,
+   "expected": "Ø14"
+  },
+  {
+   "x": "1.1608",
+   "is_int": false,
+   "expected": "Ø1.161"
+  },
+  {
+   "x": "9.5703",
+   "is_int": false,
+   "expected": "Ø9.57"
+  },
+  {
+   "x": "3.0265",
+   "is_int": false,
+   "expected": "Ø3.026"
+  },
+  {
+   "x": "37.0",
+   "is_int": false,
+   "expected": "Ø37"
+  },
+  {
+   "x": "17.12013",
+   "is_int": false,
+   "expected": "Ø17.12"
+  },
+  {
+   "x": "5.174",
+   "is_int": false,
+   "expected": "Ø5.174"
+  },
+  {
+   "x": "34.7",
+   "is_int": false,
+   "expected": "Ø34.7"
+  },
+  {
+   "x": "8.97",
+   "is_int": false,
+   "expected": "Ø8.97"
+  },
+  {
+   "x": "37.2",
+   "is_int": false,
+   "expected": "Ø37.2"
+  },
+  {
+   "x": "23.0",
+   "is_int": false,
+   "expected": "Ø23"
+  },
+  {
+   "x": "3.8559",
+   "is_int": false,
+   "expected": "Ø3.856"
+  },
+  {
+   "x": "24.64",
+   "is_int": false,
+   "expected": "Ø24.64"
+  },
+  {
+   "x": "4.25",
+   "is_int": false,
+   "expected": "Ø4.25"
+  },
+  {
+   "x": "7.47",
+   "is_int": false,
+   "expected": "Ø7.47"
+  },
+  {
+   "x": "20.66063",
+   "is_int": false,
+   "expected": "Ø20.661"
+  },
+  {
+   "x": "14.1",
+   "is_int": false,
+   "expected": "Ø14.1"
+  },
+  {
+   "x": "27.0",
+   "is_int": false,
+   "expected": "Ø27"
+  },
+  {
+   "x": "26.0",
+   "is_int": false,
+   "expected": "Ø26"
+  },
+  {
+   "x": "34.4",
+   "is_int": false,
+   "expected": "Ø34.4"
+  },
+  {
+   "x": "7.3044",
+   "is_int": false,
+   "expected": "Ø7.304"
+  },
+  {
+   "x": "19.763",
+   "is_int": false,
+   "expected": "Ø19.763"
+  },
+  {
+   "x": "2.5435",
+   "is_int": false,
+   "expected": "Ø2.543"
+  },
+  {
+   "x": "22.82",
+   "is_int": false,
+   "expected": "Ø22.82"
+  },
+  {
+   "x": "34.6",
+   "is_int": false,
+   "expected": "Ø34.6"
+  },
+  {
+   "x": "7.44",
+   "is_int": false,
+   "expected": "Ø7.44"
+  },
+  {
+   "x": "16.463",
+   "is_int": false,
+   "expected": "Ø16.463"
+  },
+  {
+   "x": "19.49",
+   "is_int": false,
+   "expected": "Ø19.49"
+  },
+  {
+   "x": "12.7",
+   "is_int": false,
+   "expected": "Ø12.7"
+  },
+  {
+   "x": "31.8411",
+   "is_int": false,
+   "expected": "Ø31.841"
+  },
+  {
+   "x": "0.90415",
+   "is_int": false,
+   "expected": "Ø0.904"
+  },
+  {
+   "x": "26.97305",
+   "is_int": false,
+   "expected": "Ø26.973"
+  },
+  {
+   "x": "23.456",
+   "is_int": false,
+   "expected": "Ø23.456"
+  },
+  {
+   "x": "39.94012",
+   "is_int": false,
+   "expected": "Ø39.94"
+  },
+  {
+   "x": "22.40547",
+   "is_int": false,
+   "expected": "Ø22.405"
+  },
+  {
+   "x": "7.09724",
+   "is_int": false,
+   "expected": "Ø7.097"
+  },
+  {
+   "x": "10.0",
+   "is_int": false,
+   "expected": "Ø10"
+  },
+  {
+   "x": "23.0351",
+   "is_int": false,
+   "expected": "Ø23.035"
+  },
+  {
+   "x": "8.043",
+   "is_int": false,
+   "expected": "Ø8.043"
+  },
+  {
+   "x": "17.0",
+   "is_int": false,
+   "expected": "Ø17"
+  },
+  {
+   "x": "19.0",
+   "is_int": false,
+   "expected": "Ø19"
+  },
+  {
+   "x": "16.045",
+   "is_int": false,
+   "expected": "Ø16.045"
+  },
+  {
+   "x": "13.83857",
+   "is_int": false,
+   "expected": "Ø13.839"
+  },
+  {
+   "x": "28.09",
+   "is_int": false,
+   "expected": "Ø28.09"
+  },
+  {
+   "x": "1.801",
+   "is_int": false,
+   "expected": "Ø1.801"
+  },
+  {
+   "x": "15.9",
+   "is_int": false,
+   "expected": "Ø15.9"
+  },
+  {
+   "x": "25.55",
+   "is_int": false,
+   "expected": "Ø25.55"
+  },
+  {
+   "x": "32.5275",
+   "is_int": false,
+   "expected": "Ø32.528"
+  },
+  {
+   "x": "21.0",
+   "is_int": false,
+   "expected": "Ø21"
+  },
+  {
+   "x": "19.38349",
+   "is_int": false,
+   "expected": "Ø19.383"
+  },
+  {
+   "x": "36.5805",
+   "is_int": false,
+   "expected": "Ø36.581"
+  },
+  {
+   "x": "36.43",
+   "is_int": false,
+   "expected": "Ø36.43"
+  },
+  {
+   "x": "19.6",
+   "is_int": false,
+   "expected": "Ø19.6"
+  },
+  {
+   "x": "33.52334",
+   "is_int": false,
+   "expected": "Ø33.523"
+  },
+  {
+   "x": "33.8883",
+   "is_int": false,
+   "expected": "Ø33.888"
+  },
+  {
+   "x": "39.683",
+   "is_int": false,
+   "expected": "Ø39.683"
+  },
+  {
+   "x": "38.69",
+   "is_int": false,
+   "expected": "Ø38.69"
+  },
+  {
+   "x": "22.94603",
+   "is_int": false,
+   "expected": "Ø22.946"
+  },
+  {
+   "x": "25.46339",
+   "is_int": false,
+   "expected": "Ø25.463"
+  },
+  {
+   "x": "28.0",
+   "is_int": false,
+   "expected": "Ø28"
+  },
+  {
+   "x": "10.408",
+   "is_int": false,
+   "expected": "Ø10.408"
+  },
+  {
+   "x": "6.103",
+   "is_int": false,
+   "expected": "Ø6.103"
+  },
+  {
+   "x": "24.59",
+   "is_int": false,
+   "expected": "Ø24.59"
+  },
+  {
+   "x": "25.0",
+   "is_int": false,
+   "expected": "Ø25"
+  },
+  {
+   "x": "12.0",
+   "is_int": false,
+   "expected": "Ø12"
+  },
+  {
+   "x": "25.0",
+   "is_int": false,
+   "expected": "Ø25"
+  },
+  {
+   "x": "38.3737",
+   "is_int": false,
+   "expected": "Ø38.374"
+  },
+  {
+   "x": "35.40654",
+   "is_int": false,
+   "expected": "Ø35.407"
+  },
+  {
+   "x": "15.77266",
+   "is_int": false,
+   "expected": "Ø15.773"
+  },
+  {
+   "x": "8.056",
+   "is_int": false,
+   "expected": "Ø8.056"
+  },
+  {
+   "x": "18.0",
+   "is_int": false,
+   "expected": "Ø18"
+  },
+  {
+   "x": "21.0",
+   "is_int": false,
+   "expected": "Ø21"
+  },
+  {
+   "x": "20.8296",
+   "is_int": false,
+   "expected": "Ø20.83"
+  },
+  {
+   "x": "15.49",
+   "is_int": false,
+   "expected": "Ø15.49"
+  },
+  {
+   "x": "27.738",
+   "is_int": false,
+   "expected": "Ø27.738"
+  },
+  {
+   "x": "29.3",
+   "is_int": false,
+   "expected": "Ø29.3"
+  },
+  {
+   "x": "12.04933",
+   "is_int": false,
+   "expected": "Ø12.049"
+  },
+  {
+   "x": "7.5",
+   "is_int": false,
+   "expected": "Ø7.5"
+  },
+  {
+   "x": "17.0",
+   "is_int": false,
+   "expected": "Ø17"
+  },
+  {
+   "x": "28.6",
+   "is_int": false,
+   "expected": "Ø28.6"
+  },
+  {
+   "x": "17.26",
+   "is_int": false,
+   "expected": "Ø17.26"
+  },
+  {
+   "x": "29.757",
+   "is_int": false,
+   "expected": "Ø29.757"
+  },
+  {
+   "x": "19.507",
+   "is_int": false,
+   "expected": "Ø19.507"
+  },
+  {
+   "x": "27.0",
+   "is_int": false,
+   "expected": "Ø27"
+  },
+  {
+   "x": "31.0",
+   "is_int": false,
+   "expected": "Ø31"
+  },
+  {
+   "x": "5.8",
+   "is_int": false,
+   "expected": "Ø5.8"
+  },
+  {
+   "x": "30.0",
+   "is_int": false,
+   "expected": "Ø30"
+  },
+  {
+   "x": "21.6",
+   "is_int": false,
+   "expected": "Ø21.6"
+  },
+  {
+   "x": "4.843",
+   "is_int": false,
+   "expected": "Ø4.843"
+  },
+  {
+   "x": "21.656",
+   "is_int": false,
+   "expected": "Ø21.656"
+  },
+  {
+   "x": "20.85",
+   "is_int": false,
+   "expected": "Ø20.85"
+  },
+  {
+   "x": "26.0",
+   "is_int": false,
+   "expected": "Ø26"
+  },
+  {
+   "x": "6.0",
+   "is_int": false,
+   "expected": "Ø6"
+  },
+  {
+   "x": "27.2",
+   "is_int": false,
+   "expected": "Ø27.2"
+  },
+  {
+   "x": "39.198",
+   "is_int": false,
+   "expected": "Ø39.198"
+  },
+  {
+   "x": "24.431",
+   "is_int": false,
+   "expected": "Ø24.431"
+  },
+  {
+   "x": "16.35",
+   "is_int": false,
+   "expected": "Ø16.35"
+  },
+  {
+   "x": "26.472",
+   "is_int": false,
+   "expected": "Ø26.472"
+  },
+  {
+   "x": "14.12625",
+   "is_int": false,
+   "expected": "Ø14.126"
+  },
+  {
+   "x": "1.806",
+   "is_int": false,
+   "expected": "Ø1.806"
+  },
+  {
+   "x": "36.14",
+   "is_int": false,
+   "expected": "Ø36.14"
+  },
+  {
+   "x": "29.0001",
+   "is_int": false,
+   "expected": "Ø29"
+  },
+  {
+   "x": "19.0",
+   "is_int": false,
+   "expected": "Ø19"
+  },
+  {
+   "x": "19.439",
+   "is_int": false,
+   "expected": "Ø19.439"
+  },
+  {
+   "x": "39.0",
+   "is_int": false,
+   "expected": "Ø39"
+  },
+  {
+   "x": "17.9",
+   "is_int": false,
+   "expected": "Ø17.9"
+  },
+  {
+   "x": "31.373",
+   "is_int": false,
+   "expected": "Ø31.373"
+  },
+  {
+   "x": "20.08",
+   "is_int": false,
+   "expected": "Ø20.08"
+  },
+  {
+   "x": "21.2207",
+   "is_int": false,
+   "expected": "Ø21.221"
+  },
+  {
+   "x": "5.49",
+   "is_int": false,
+   "expected": "Ø5.49"
+  },
+  {
+   "x": "7.892",
+   "is_int": false,
+   "expected": "Ø7.892"
+  },
+  {
+   "x": "35.31",
+   "is_int": false,
+   "expected": "Ø35.31"
+  },
+  {
+   "x": "34.8578",
+   "is_int": false,
+   "expected": "Ø34.858"
+  },
+  {
+   "x": "35.563",
+   "is_int": false,
+   "expected": "Ø35.563"
+  },
+  {
+   "x": "1.933",
+   "is_int": false,
+   "expected": "Ø1.933"
+  },
+  {
+   "x": "14.599",
+   "is_int": false,
+   "expected": "Ø14.599"
+  },
+  {
+   "x": "19.51009",
+   "is_int": false,
+   "expected": "Ø19.51"
+  },
+  {
+   "x": "22.64922",
+   "is_int": false,
+   "expected": "Ø22.649"
+  },
+  {
+   "x": "30.9",
+   "is_int": false,
+   "expected": "Ø30.9"
+  },
+  {
+   "x": "13.334",
+   "is_int": false,
+   "expected": "Ø13.334"
+  },
+  {
+   "x": "39.146",
+   "is_int": false,
+   "expected": "Ø39.146"
+  },
+  {
+   "x": "18.6292",
+   "is_int": false,
+   "expected": "Ø18.629"
+  },
+  {
+   "x": "9.68",
+   "is_int": false,
+   "expected": "Ø9.68"
+  },
+  {
+   "x": "13.1",
+   "is_int": false,
+   "expected": "Ø13.1"
+  },
+  {
+   "x": "9.8324",
+   "is_int": false,
+   "expected": "Ø9.832"
+  },
+  {
+   "x": "9.0",
+   "is_int": false,
+   "expected": "Ø9"
+  },
+  {
+   "x": "15.51312",
+   "is_int": false,
+   "expected": "Ø15.513"
+  },
+  {
+   "x": "0.9",
+   "is_int": false,
+   "expected": "Ø0.9"
+  },
+  {
+   "x": "29.767",
+   "is_int": false,
+   "expected": "Ø29.767"
+  },
+  {
+   "x": "15.46",
+   "is_int": false,
+   "expected": "Ø15.46"
+  },
+  {
+   "x": "33.745",
+   "is_int": false,
+   "expected": "Ø33.745"
+  },
+  {
+   "x": "37.35",
+   "is_int": false,
+   "expected": "Ø37.35"
+  },
+  {
+   "x": "28.76",
+   "is_int": false,
+   "expected": "Ø28.76"
+  },
+  {
+   "x": "26.295",
+   "is_int": false,
+   "expected": "Ø26.295"
+  },
+  {
+   "x": "4.15349",
+   "is_int": false,
+   "expected": "Ø4.153"
+  },
+  {
+   "x": "20.11",
+   "is_int": false,
+   "expected": "Ø20.11"
+  },
+  {
+   "x": "5.5",
+   "is_int": false,
+   "expected": "Ø5.5"
+  },
+  {
+   "x": "21.0",
+   "is_int": false,
+   "expected": "Ø21"
+  },
+  {
+   "x": "6.68276",
+   "is_int": false,
+   "expected": "Ø6.683"
+  },
+  {
+   "x": "18.61864",
+   "is_int": false,
+   "expected": "Ø18.619"
+  },
+  {
+   "x": "36.64503",
+   "is_int": false,
+   "expected": "Ø36.645"
+  }
+ ],
+ "escape_fts": [
+  {
+   "q": "10012",
+   "expected": "10012*"
+  },
+  {
+   "q": "haas 5x",
+   "expected": "haas* 5x*"
+  },
+  {
+   "q": "say \"hi\"",
+   "expected": "say* hi*"
+  },
+  {
+   "q": "a.b:c,d;e*f+g-h/i^j$k@l(m)n[o]p>q<r",
+   "expected": "a* b* c* d* e* f* g* h* i* j* k* l* m* n* o* p* q* r*"
+  },
+  {
+   "q": "...",
+   "expected": ""
+  },
+  {
+   "q": "",
+   "expected": ""
+  },
+  {
+   "q": "  spaced   out  ",
+   "expected": "spaced* out*"
+  },
+  {
+   "q": "ձկխաչիա",
+   "expected": "ձկխաչիա*"
+  },
+  {
+   "q": "ABC123456_005-REV-C",
+   "expected": "ABC123456_005* REV* C*"
+  },
+  {
+   "q": "x*",
+   "expected": "x*"
+  },
+  {
+   "q": "-",
+   "expected": ""
+  },
+  {
+   "q": "a-b",
+   "expected": "a* b*"
+  },
+  {
+   "q": "C++",
+   "expected": "C*"
+  },
+  {
+   "q": "2024SP3",
+   "expected": "2024SP3*"
+  }
+ ]
+}

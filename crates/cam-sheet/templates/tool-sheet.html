@@ -1,0 +1,164 @@
+<!doctype html>
+{#-
+  CAM-workshop tool sheet, A4 portrait.
+
+  A MiniJinja (Jinja2) template; values are HTML-escaped. What it can use is
+  listed in docs/tool-sheet-template.md: shop, title, generated, show.*,
+  project.*, columns, tools, setups, picture, icons, icon_column.
+-#}
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ project.name }} — {{ title }}</title>
+<style>
+  @page { size: A4 portrait; margin: 10mm 10mm 12mm 10mm; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 9pt; color: #111; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-end;
+           border-bottom: 1.5pt solid #111; padding-bottom: 2mm; margin-bottom: 3mm; }
+  header .shop { font-size: 8.5pt; color: #555; text-transform: uppercase; letter-spacing: .05em; }
+  header h1 { font-size: 17pt; margin: 0; line-height: 1.15; }
+  header .sub { font-size: 10pt; color: #444; }
+  header .meta { text-align: right; font-size: 8pt; color: #555; white-space: nowrap; }
+
+  .top { display: flex; gap: 5mm; margin-bottom: 2mm; }
+  .facts { flex: 1; border-collapse: collapse; align-self: flex-start; }
+  .facts th { text-align: left; font-weight: 600; color: #555; width: 30mm;
+              padding: .7mm 2mm .7mm 0; vertical-align: top; white-space: nowrap; }
+  .facts td { padding: .7mm 0; vertical-align: top; }
+  .facts .small { font-size: 7.5pt; color: #555; word-break: break-all; }
+  .picture { flex: none; width: 72mm; height: 48mm; border: .5pt solid #bbb;
+             display: flex; align-items: center; justify-content: center; }
+  .picture img { max-width: 100%; max-height: 100%; }
+
+  h2 { font-size: 11pt; margin: 4mm 0 1.5mm; }
+  table.grid { width: 100%; border-collapse: collapse; }
+  .grid th, .grid td { border: .5pt solid #999; padding: .8mm 1.4mm; text-align: left; vertical-align: top; }
+  .grid thead { display: table-header-group; }
+  .grid thead th { background: #e6e6e6; font-weight: 600; white-space: nowrap; }
+  .grid tr { break-inside: avoid; }
+  .grid tbody tr:nth-child(even) td { background: #f6f6f6; }
+  .grid .num { text-align: right; white-space: nowrap; }
+  .grid .tool { font-weight: 700; white-space: nowrap; }
+  .grid td.check { width: 7mm; }
+  .grid td.nowrap { white-space: nowrap; }
+  .icon { display: inline-block; width: 4.2mm; height: 4.2mm; margin-right: 1.2mm;
+          vertical-align: -1.1mm; }
+  .icon svg { display: block; width: 100%; height: 100%; }
+  .grid tbody tr.setup td { background: #d9d9d9; font-weight: 700; }
+
+  .notes { margin-top: 4mm; break-inside: avoid; }
+  .notes .line { border-bottom: .5pt solid #999; height: 7mm; }
+  .signatures { display: flex; gap: 5mm; margin-top: 7mm; break-inside: avoid; }
+  .signatures div { flex: 1; border-top: .6pt solid #111; padding-top: 1mm; font-size: 8pt; color: #555; }
+  footer { margin-top: 4mm; font-size: 7pt; color: #777; word-break: break-all; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    {% if shop %}<div class="shop">{{ shop }}</div>{% endif %}
+    <h1>{{ project.name }}</h1>
+    <div class="sub">{{ title }}{% if project.customer %} · {{ project.customer }}{% endif %}</div>
+  </div>
+  <div class="meta">{{ generated }}</div>
+</header>
+
+{% set names = show.setups and project.setup_names %}
+{% if show.summary or names or (show.picture and picture) %}
+<section class="top">
+  {% if show.summary or names %}
+  <table class="facts">
+    {% for row in [
+      ["Machine", project.machine],
+      ["Post-processor", project.post_processor],
+      ["Material", project.material],
+      ["Stock", project.stock],
+      ["Part size", project.part_size],
+      ["Axes", project.axes],
+      ["Setups", project.setup_count],
+      ["Operations", project.operation_count],
+      ["Tools", project.tool_count],
+    ] %}
+      {% if names and row[0] == "Setups" %}<tr><th>Setups</th><td>{% for name in names %}<div>{{ name }}</div>{% endfor %}</td></tr>
+      {% elif row[1] and show.summary %}<tr><th>{{ row[0] }}</th><td>{{ row[1] }}</td></tr>{% endif %}
+    {% endfor %}
+    {% if show.summary %}
+    {% if project.cycle %}
+      <tr><th>Cycle time</th><td>{{ project.cycle }}{% if project.cycle_note %} <span class="small">({{ project.cycle_note }})</span>{% endif %}</td></tr>
+    {% endif %}
+    {% if project.cam %}<tr><th>CAM</th><td>{{ project.cam }}</td></tr>{% endif %}
+    {% if project.modified %}<tr><th>Saved</th><td>{{ project.modified }}</td></tr>{% endif %}
+    {% if project.model_path %}<tr><th>Model</th><td class="small">{{ project.model_path }}</td></tr>{% endif %}
+    {% endif %}
+  </table>
+  {% endif %}
+  {% if show.picture and picture %}
+  <div class="picture"><img src="{{ picture|safe }}" alt="Part"></div>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if show.tools and tools %}
+<h2>Tools</h2>
+<table class="grid tools">
+  <thead><tr>
+    {% for c in columns %}<th class="{% if c.numeric %}num{% endif %}">{{ c.label }}</th>{% endfor %}
+  </tr></thead>
+  <tbody>
+  {% for t in tools %}
+    <tr>
+    {% for cell in t.cells %}{% set c = columns[loop.index0] %}
+      <td class="{% if c.numeric %}num{% endif %}{% if c.key == 'number' %} tool{% endif %}{% if c.key == 'check' %} check{% endif %}{% if c.key in ['type', 'holder'] %} nowrap{% endif %}">
+        {%- if show.icons and c.key == icon_column %}<span class="icon">{{ t.icon|safe }}</span>{% endif %}{{ cell }}</td>
+    {% endfor %}
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+
+{% if show.operations and setups %}
+<h2>Operations</h2>
+<table class="grid operations">
+  <thead><tr>
+    <th class="num">#</th><th>Operation</th><th>Type</th><th>Tool</th><th class="num">Time</th>
+  </tr></thead>
+  <tbody>
+  {% for setup in setups %}
+    {% if setup.name %}
+    <tr class="setup"><td colspan="5">{{ setup.name }} · {{ setup.count }} ops{% if setup.time %} · {{ setup.time }}{% endif %}</td></tr>
+    {% endif %}
+    {% for op in setup.operations %}
+    <tr>
+      <td class="num">{{ op.number }}</td>
+      <td>{{ op.name }}</td>
+      <td>{{ op.kind }}</td>
+      <td class="tool">{% if show.icons and op.icon %}<span class="icon">{{ op.icon|safe }}</span>{% endif %}{{ op.tool }}</td>
+      <td class="num">{{ op.time }}</td>
+    </tr>
+    {% endfor %}
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+
+{% if show.notes %}
+<section class="notes">
+  <h2>Notes</h2>
+  {% for i in range(5) %}<div class="line"></div>{% endfor %}
+</section>
+{% endif %}
+
+{% if show.signatures %}
+<section class="signatures">
+  {% for name in signatures %}<div>{{ name }}</div>{% endfor %}
+</section>
+{% endif %}
+
+<footer>{{ project.path }}</footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+[package]
+name = "cam-adapters"
+description = "The CAM systems CAM-workshop supports: the list of adapters"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+cam-core.workspace = true
+cam-files.workspace = true
+cam-solidcam.workspace = true
+
+[lints]
+workspace = true

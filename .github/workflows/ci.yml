@@ -1,0 +1,92 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push to a branch stops the run of the older one.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref_type == 'branch' }}
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  check:
+    name: Checks and tests
+    # The application is for Windows: its window, Edge for the tool sheets, COM.
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install the toolchain of rust-toolchain.toml
+        run: rustup toolchain install
+      - name: Format
+        run: cargo fmt --all --check
+      - uses: Swatinem/rust-cache@v2
+      - name: Clippy
+        run: cargo clippy --locked --workspace --all-targets -- -D warnings
+      - name: Tests
+        run: cargo test --locked --workspace
+      - name: Documentation
+        run: cargo doc --locked --workspace --no-deps --document-private-items
+        env:
+          RUSTDOCFLAGS: -D warnings
+
+  # cam-workshop.exe and cam-cli.exe, to download from the page of the run.
+  build:
+    name: Windows build
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - name: The tag is the version of the programs
+        if: github.ref_type == 'tag'
+        run: |
+          $version = (Select-String -Path Cargo.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
+          if ("v$version" -ne $env:GITHUB_REF_NAME) { throw "Cargo.toml says $version, the tag $env:GITHUB_REF_NAME" }
+      - name: Install the toolchain of rust-toolchain.toml
+        run: rustup toolchain install
+      - uses: Swatinem/rust-cache@v2
+      - name: Build
+        run: cargo xtask release
+      - uses: actions/upload-artifact@v7
+        with:
+          name: cam-workshop-windows-x64
+          if-no-files-found: error
+          path: |
+            target/release/cam-workshop.exe
+            target/release/cam-cli.exe
+            target/release/THIRD-PARTY-LICENSES.txt
+
+  # A tag such as v0.2.0 becomes a release, once everything above is fine.
+  release:
+    name: Release
+    if: github.ref_type == 'tag'
+    needs: [check, build]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: cam-workshop-windows-x64
+          path: cam-workshop
+      - name: Pack and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          file="cam-workshop-${GITHUB_REF_NAME#v}-windows-x64.zip"
+          zip -r "$file" cam-workshop
+          sha256sum "$file" > "$file.sha256"
+          gh release create "$GITHUB_REF_NAME" "$file" "$file.sha256" \
+            --verify-tag --title "CAM-workshop ${GITHUB_REF_NAME#v}" --generate-notes
